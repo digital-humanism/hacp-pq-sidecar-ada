@@ -1,0 +1,3268 @@
+{
+  "profile": "HACP-PQ-ADA-EX1",
+  "algorithm": "ML-DSA-87",
+  "mode": "pure",
+  "context": "empty",
+  "source_baseline": "dd80737668578bebb9e550f76aed34680d57f00e",
+  "public_key_bytes": 2592,
+  "public_key_sha256": "0d97648cb1e359170437c354adc9f60414643b6f43c5102eaefbbaeefc6517e4",
+  "cases": [
+    {
+      "source_path": "vectors/core/core_inv1_001_golden.json",
+      "source_sha256": "c9e84d6bacb0e52e95fc2b05a3636ba2409764589e735d8286e354e49265fb90",
+      "source_git_blob": "93c21f241cc022fc4cbd0149751d31ff122b49d5",
+      "pq_path": "vectors-pq/core/core_inv1_001_golden.json",
+      "pq_sha256": "82399a0ca92718ba6d2d286c72efd72871f634be8e42ba3dd09ec2dd972b4d64",
+      "test_id": "CORE-INV1-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "action_hash": "f65e98170ef597c50f9333c1c5d58dd333365959287c4ae6932eba2baf9b5813"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 467,
+          "signing_message_sha256": "a9fb85530907f2426249996f5cf6a584ca4c41b947999e53c102b321b35cd711",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "01fb0ba2d33c112b49ea3171abc524e7ea69403f934fab8a081ed1074a765b74"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "48fe4926a882514ae8ec4f588da375c94db5c8387a662a34fd8bd07c2c4f6ce0",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "f9066de42ecca11e117cb3143c7213ae724bfecf7d635618ee3e05c6d7d061ee"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv1_002_negative.json",
+      "source_sha256": "6158a16bb6f64918d1736956b109a17b59e049b433934f618e8319f318ba86cb",
+      "source_git_blob": "94829fe1648509d7df6349e71a21211817aabdf4",
+      "pq_path": "vectors-pq/core/core_inv1_002_negative.json",
+      "pq_sha256": "90ebbcb780e216d1d1b89428f6a4b5c2a52ade4e20d2fea58b1f0349cef0526d",
+      "test_id": "CORE-INV1-002",
+      "expected": {
+        "outcome": "CHECKPOINT",
+        "reason_codes": [
+          "HUMAN_REQUIRED"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 515,
+          "signing_message_sha256": "dd305b3c78b04a4b588c29df68dc59a94ea28ee6215914ca6d3c8ce35d44a9bb",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv1_005_negative.json",
+      "source_sha256": "93fb87509229dbe9a46b1ee06936525e9a58fe652877d273d9bff20de29cd71a",
+      "source_git_blob": "084f0f70aaf7c49326ad6bfc2fd63404409be9c2",
+      "pq_path": "vectors-pq/core/core_inv1_005_negative.json",
+      "pq_sha256": "73c585bbf8d76f49a990a092f8ae95f01a45f9113c0b4d192f98b3f0be2a1548",
+      "test_id": "CORE-INV1-005",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "ENVELOPE_EXPIRED"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 505,
+          "signing_message_sha256": "ef654bf0016173ca41691ef264bda657e57dfd5d8c8d8a7828cd26f0e4cfedb4",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv1_006_negative.json",
+      "source_sha256": "3c398992093632417ef9ba7f5075eae797b0e83d6bff913921adeb909cd8a222",
+      "source_git_blob": "e216e5f401814a8d17daab94ae75d0cefa893d65",
+      "pq_path": "vectors-pq/core/core_inv1_006_negative.json",
+      "pq_sha256": "85aa178f2fcc2e258b8393605647c58a9ae5cd391d8bc8eee4c114fd4223f43a",
+      "test_id": "CORE-INV1-006",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "CHECKPOINT_TIMEOUT"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 489,
+          "signing_message_sha256": "86239127786e465958b29e5f576c1f8cd4b8813773f4c5c6d4896ee3b6a708b5",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv2_001_golden.json",
+      "source_sha256": "ccbf2683d8a164d70ae5a73b8cb75a8f6a409c1294fd38ae40792591d9c68bc4",
+      "source_git_blob": "c429acc2175a06fc13b4cfadae669089e339995c",
+      "pq_path": "vectors-pq/core/core_inv2_001_golden.json",
+      "pq_sha256": "4644e3a185732a073914b9e02b33c35bf3c56f6ab876103a506b7a401272e224",
+      "test_id": "CORE-INV2-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "action_hash": "ca82e979c6fc1dedbfaa6a1c3d87511facd286896735cf4cde74c572ab91e6d4"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 536,
+          "signing_message_sha256": "5aab965ab0371c021d333026588deb42da2943dd382a62ee88261a2048bb0d60",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "a5940a13486c091cf3daae3bf75547bf73d5e75dfbd192ab0bdf53b275335547"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "6e5e4c4d12dac3fb6a8ebd6018ceb2276547f48312f2d301780cd9ee5c7bd91f",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "63b0bf9f786c0a8333b205dd6bd990a9a17caee85fee3192c72bcdb4f97952a3"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv2_002_negative.json",
+      "source_sha256": "388aebbc439f45bbec8a343fe81bdee3c3d3927c63d04ff3129f55419bf30c67",
+      "source_git_blob": "e83969eef48d613248bf7596ec3d085b8fdbb413",
+      "pq_path": "vectors-pq/core/core_inv2_002_negative.json",
+      "pq_sha256": "6d197e5601d4d9f2cf4829290015bbca20bd17c8bfd83b5d147b00d8b8367ccc",
+      "test_id": "CORE-INV2-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "BOUNDARY_CROSSING"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 471,
+          "signing_message_sha256": "f4d79c92dcc1d2b9384622b23481195b547073136d9d895f533ba450c756022f",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv2_003_negative.json",
+      "source_sha256": "c965a3de2431d15df33ae2e045e33f33086c165f682dcc52bf972a583715da83",
+      "source_git_blob": "901fb30744b16d274a365e43159054a9f6dd5520",
+      "pq_path": "vectors-pq/core/core_inv2_003_negative.json",
+      "pq_sha256": "ed8d67f28c8621ab889f1ca0272866845efa1caab35538566e6466594c3be0e9",
+      "test_id": "CORE-INV2-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "BOUNDARY_CROSSING"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 465,
+          "signing_message_sha256": "8d31e61ef136394bca3e174c6af2e49d9b285fc5cea07f2dc1ae2b89201b0717",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv2_004_negative.json",
+      "source_sha256": "a3af5e4326f5632e4f9d7a5b243affd01ebe9f6b1bbf1682c26f906815dfbbae",
+      "source_git_blob": "6d34b94609f8088c06827be261c68cf90e92fe09",
+      "pq_path": "vectors-pq/core/core_inv2_004_negative.json",
+      "pq_sha256": "6de1f9431b43355255e9ecd56f1c6da11287d5565acea000cefb1659386c29dd",
+      "test_id": "CORE-INV2-004",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "BOUNDARY_CROSSING"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 429,
+          "signing_message_sha256": "1e5460f44f1d45cec495641704369bf0ec74413b793239fcafe6902b4cd5e33a",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv2_005_negative.json",
+      "source_sha256": "729a209dbf591f36db5fd868aa3717f6e1d0372fb4021fad1dc2b9e7029b0d57",
+      "source_git_blob": "be8db90e1153ebf66cf48e8f9f0d649eb38d0a38",
+      "pq_path": "vectors-pq/core/core_inv2_005_negative.json",
+      "pq_sha256": "b4132abbbe3a4d68b3a437e7e21a065e74000a82e0a6975469d4f16fc4138ecd",
+      "test_id": "CORE-INV2-005",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 473,
+          "signing_message_sha256": "4f27f724ec4f5ea1320bf790890721aed8fe131a4f41926c5f2d881a6803ceaa",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv2_006_negative.json",
+      "source_sha256": "5376a9c9902d78dcf06eaf216c6047bcd7dbb53c88f7ead655185a0cb8d023c0",
+      "source_git_blob": "dfe3a86c97c158cbd2a9b1ca502ad22607ff812b",
+      "pq_path": "vectors-pq/core/core_inv2_006_negative.json",
+      "pq_sha256": "86a6638d17d4f8ab8a7d865a91d1831b60d69b203e31c9f0c3c2a320840f7f17",
+      "test_id": "CORE-INV2-006",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "BOUNDARY_CROSSING"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 471,
+          "signing_message_sha256": "79b7026cc7ec175415f5fd25b233943ce83557ecbacc507ed9e2295ae6836a4c",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv2_007_negative.json",
+      "source_sha256": "466e868c5d020e4573c87ef156106095f6f9ee00a8035a0f61fd7846ca464b78",
+      "source_git_blob": "4fbf95b82d8ee77500630629a61a43ae4679e6d0",
+      "pq_path": "vectors-pq/core/core_inv2_007_negative.json",
+      "pq_sha256": "19201dfdb449678c015b25afa393d836ed25085f7d45bca4317cf5db9d0f8ec6",
+      "test_id": "CORE-INV2-007",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "BOUNDARY_CROSSING"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 473,
+          "signing_message_sha256": "3c2a1915da8acd3cbeb126a52f218110acb5db62a373e8d6b170e0b10928112a",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv2_008_negative.json",
+      "source_sha256": "53e5cc8c3d7cb6b02400705a9d35e5037b98402f8205da757c5c92ea1fc352f4",
+      "source_git_blob": "ce1003fb565b2dafd11ac9fc57690e7fc8d45772",
+      "pq_path": "vectors-pq/core/core_inv2_008_negative.json",
+      "pq_sha256": "4057db7636989fe436dfecf753d7ccaeb57e5f8e5d9952173ba948d1231e0363",
+      "test_id": "CORE-INV2-008",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "UNKNOWN_ATTRIBUTE"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "ee37e4f6c873c17e0293384bb720867e0be04ccaee01f3f2f37b42a92ea9a594",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv3_001_golden.json",
+      "source_sha256": "0e1d480bf0b6fb91e1787f631dc6248bd1c2b06d4fd25dc167a2680ee4c913b9",
+      "source_git_blob": "d30ef74cd7f98608ab53bdcdf462e8063b145b85",
+      "pq_path": "vectors-pq/core/core_inv3_001_golden.json",
+      "pq_sha256": "bdebbbd166c0d9abd2e724182d7cf7a7fbe7e73a8d85d2b3caa3f37e4c3a9e8f",
+      "test_id": "CORE-INV3-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "action_hash": "5dd0154322d58283f02c6c623e29b66c77b74ea659d1b6a43aaf064d3555a69e"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 446,
+          "signing_message_sha256": "d62444d984c364671133ea99af626e6fa2ef18d6d2c5c6250a3a0ed6f2dfbacd",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "2aa03b202b55c39182278a2168d94652b42eadae93c9ee9616151b495864ea24"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "47906429e36f3ca3b529e6d98e0810af03ac7ec7c47a0340a61c267d116aa2c2",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "e7db8c9b9fd7d079c27e60a6fd8accfb195e2e652f5b00f9c84f0aa6fc3db1ab"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv3_002_negative.json",
+      "source_sha256": "b4e78ca1ff663eac948a9f8cd571f52b3329372442faa8177a356207fe3d3708",
+      "source_git_blob": "b5af1aea5125b391d8c2a89b3df133a7c8006fda",
+      "pq_path": "vectors-pq/core/core_inv3_002_negative.json",
+      "pq_sha256": "c823d4baa34562011299c6741d7dcde0992b93b6c8a458bc0a3c9047fc79175a",
+      "test_id": "CORE-INV3-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "HASH_MISMATCH"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 446,
+          "signing_message_sha256": "d62444d984c364671133ea99af626e6fa2ef18d6d2c5c6250a3a0ed6f2dfbacd",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "08cb3af9d80bacef4d27f7fa426721aa5c46ae8b7290b6a3f2e584ed80ae8307"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "47906429e36f3ca3b529e6d98e0810af03ac7ec7c47a0340a61c267d116aa2c2",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "753f2bb88237ef606a0d591a28b43c2ac392a17ca07a7339fdf4bb079666e287"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv3_003_negative.json",
+      "source_sha256": "b90b784d7ba3de480324e0d3503b8867bbf3b806decfebcae67c98b328ae50c3",
+      "source_git_blob": "7c8a5509db7541f1b56a9881d38d50afa2b6238c",
+      "pq_path": "vectors-pq/core/core_inv3_003_negative.json",
+      "pq_sha256": "f8f7ff360db53a06291a27a5f214f32ddcbd0b4f4c9abeca059ade99ba1d998a",
+      "test_id": "CORE-INV3-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "TOKEN_ENVELOPE_MISMATCH"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 443,
+          "signing_message_sha256": "79fda7144f8e553323908cf274673a8aab698927114fc4835ea0ddd879232888",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "a6059911e8d5afabcee43d15a902dd5d4990a34f9633387cad26f8806619e712",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv3_004_negative.json",
+      "source_sha256": "37b743315174a7df3056a6bac72942f95bdda31aa07048c66a3afc8fd16039c3",
+      "source_git_blob": "898bafe1c477db780e1f62e343d925af9b2a76cd",
+      "pq_path": "vectors-pq/core/core_inv3_004_negative.json",
+      "pq_sha256": "6bf597ed3a4eec76d0bfaf88c0305754160ade8b6fb0b768609729d0dfe6c151",
+      "test_id": "CORE-INV3-004",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "TOKEN_EXPIRED"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 434,
+          "signing_message_sha256": "5a856c3614345f027a7308521e695bdb5aeeffd8e18b553304394f20387351c0",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 372,
+          "signing_message_sha256": "8e3dcd79cd85834433d97d4b7acb62e951d21fff1afd64fc80f6526235608894",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv4_001_golden.json",
+      "source_sha256": "fbe61a8aaf91a7beb6dec744c9dab4099e2948d9eaa9498d42923a28c7c0e4ea",
+      "source_git_blob": "966acb55bac420d836f827af49740b79342a655b",
+      "pq_path": "vectors-pq/core/core_inv4_001_golden.json",
+      "pq_sha256": "a226bf9bbb4f28e15ff2317633dc2c1755948db87c9bad320d3e341d9cc42ae9",
+      "test_id": "CORE-INV4-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "provenance_event_id": "77777777-7777-7777-7777-777777777777",
+        "action_hash": "75e8e48a67b90604b1b1fcbcbfa3382975e525ef7fe1ca8fbb4510aba5eb40cf"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 435,
+          "signing_message_sha256": "d939dcc9ce1a3f96ca2219f23882bc72fda11260113fa0bf8b86b861f1bbb8ac",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "840bcaee4849ce9acf0a69dfa5b091a2c9892b42b74e68c9514ea86ed530a40b"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "0442e26e8988404fef32319e0b3a52c0428c7192bae9fecb1765c2dc95a407a3",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "c7150990215072eafb10cba18b98aae42083be1cb51073414ca26472b8f3a422"
+        },
+        {
+          "path": "inputs.provenance_event",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 366,
+          "signing_message_sha256": "cf8556363be3d255567ad9311df2db438c1b44583bb385613f40a0a310831bc9",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "5339587a0471dc87f765159e1a6923350cbcb450aaffac0ef8b57d6a847cd2d7"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv4_002_golden.json",
+      "source_sha256": "bd8664e69318ccf212aaa508d4a211297abceedcdd8db7c224bdb702eb42e7d0",
+      "source_git_blob": "0b4620e7c15df9035407572460855706f0501442",
+      "pq_path": "vectors-pq/core/core_inv4_002_golden.json",
+      "pq_sha256": "120f12768d0f54c0f5aa545ca93c82a549d4f1b454a682dedf68518e3943101f",
+      "test_id": "CORE-INV4-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "TOKEN_REVOKED"
+        ],
+        "provenance_events": [
+          "ISSUED",
+          "REVOKED"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 453,
+          "signing_message_sha256": "9b91286ebd7b28f79a25c032d147315f5a6967d139fa614a0ca7449ed0481125",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 372,
+          "signing_message_sha256": "8e3dcd79cd85834433d97d4b7acb62e951d21fff1afd64fc80f6526235608894",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.revocation_record",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 240,
+          "signing_message_sha256": "90d60d4431877a57bd10f493d9c217adc9a7a7e496f8cb4e5e80b1d79a90c917",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv4_003_negative.json",
+      "source_sha256": "70df40b47d0f8116f02290f41714e1f0dbc79309fa633868d40bfdf46ac1a7a9",
+      "source_git_blob": "8cdb0e7f6ba03cc037d3299a3686d113750198a5",
+      "pq_path": "vectors-pq/core/core_inv4_003_negative.json",
+      "pq_sha256": "36e459c90faaa498ca4c325c68888427b37ce3394ba5f3b8cfa14133daa32f61",
+      "test_id": "CORE-INV4-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "TRACEABILITY_FAILURE"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 435,
+          "signing_message_sha256": "0b4ad425fe8f2ed93629bc88de21f2feb6a776df230c5dd2c5431a90b7b2fb05",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.provenance_event",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 366,
+          "signing_message_sha256": "bff3f6f2dd158695a5745432780eeefae938d23a9ddff05a75754baa53cd52cb",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv4_004_negative.json",
+      "source_sha256": "ca2979ff8b2f6fc2518b1f3fd1e64c305f81415b80d8eab964cfc097cf35c4e5",
+      "source_git_blob": "9333f6123d7c98cb59239a06937b502b9a757ccb",
+      "pq_path": "vectors-pq/core/core_inv4_004_negative.json",
+      "pq_sha256": "550fe6b4032c6fd7fa652cb004a78e17764c85d0a950e4c10982351e811e5f34",
+      "test_id": "CORE-INV4-004",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "TRACEABILITY_MISSING"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 434,
+          "signing_message_sha256": "ec61c2d8b294b3551c9d32e96c1fd71e87a36983708ad357bddb9b142b340d32",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv4_005_negative.json",
+      "source_sha256": "16e36a3b591493eec70c3491d6ae02f5cfa774803c3bad793c79c11e0cb977ba",
+      "source_git_blob": "772c89fdea365b9e53682dc6a96df74363b88d0b",
+      "pq_path": "vectors-pq/core/core_inv4_005_negative.json",
+      "pq_sha256": "fd0260c9458ff88166fd484e5742ebcdb8bab7c97ef2394fc993e4c4f54973fc",
+      "test_id": "CORE-INV4-005",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "TRACEABILITY_FAILURE"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 436,
+          "signing_message_sha256": "2696e6b9bd46791879ca31d030fdb09cffddd087761d400110c36cc9b65cd06c",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.provenance_event",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 313,
+          "signing_message_sha256": "833f863e0b031d5efeca3449a8e888b87912180c21e499f611467d3a2c6af053",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv5_001_golden.json",
+      "source_sha256": "33881271f2c8fe3e82f643975c151f54ee1efd0d6f4297c7bf90e116179ede1c",
+      "source_git_blob": "6b4f2dbd4176a53ae6321cf3f56a28f94571d493",
+      "pq_path": "vectors-pq/core/core_inv5_001_golden.json",
+      "pq_sha256": "f7121aa87300af3b8deb3cb400909187dab3c6407cd08829d65b8762c57329e2",
+      "test_id": "CORE-INV5-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "action_hash": "75e8e48a67b90604b1b1fcbcbfa3382975e525ef7fe1ca8fbb4510aba5eb40cf"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 438,
+          "signing_message_sha256": "8573cb5197ce7934a4818eb2efbfad4f8877ea6393a7239b0553fbd95f72de01",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "8d3b18715dfa0952ff1b171b1d3e57732854e925517d48e731ba99421aaaaafa"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "0442e26e8988404fef32319e0b3a52c0428c7192bae9fecb1765c2dc95a407a3",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "e83cb47fd59feb00007f4c362d870a1793cf425c221458da3efe9fb2a3c68ae0"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv5_002_negative.json",
+      "source_sha256": "766798c01f7999573522c0c7d12cf2dc79090f7cf92699e94bc2eeb6eb91a5c3",
+      "source_git_blob": "de3047e62d6ad153df3c538c206244813f1ed7db",
+      "pq_path": "vectors-pq/core/core_inv5_002_negative.json",
+      "pq_sha256": "aa3af43a2e942798d14ed645986c22fe3a2bf7b7d1b51f58188b03d1ad417503",
+      "test_id": "CORE-INV5-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SIGNATURE_FAILURE"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 444,
+          "signing_message_sha256": "938c96fa1554ccba1787bf39028e11bfc558b2e37c14929761f8e589ef0acad6",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "852f9575b2718c32d3ee387c5d135f8df161de66bc0f8210a8e0e8569167638f"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": false,
+          "disposition": "INVALID_CRYPTO_RESIGN_AND_TAMPER",
+          "signing_message_bytes": 426,
+          "signing_message_sha256": "5a67e524daf4d4751a83dfb2d27eab0362832d3f56a0b2961a7a2cfe68cc1e60",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "d5339844593f16756bc89afe4554fdd898480b0b25caa8809db72e160fd48336"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv5_003_negative.json",
+      "source_sha256": "ec8ef03f5223b3041668eefa4c080452cdb9c8075861fa2a8c96bd16092c9bf8",
+      "source_git_blob": "f9901643494a0f711f2f601519d343376b2de339",
+      "pq_path": "vectors-pq/core/core_inv5_003_negative.json",
+      "pq_sha256": "b4d8070505f4edbb5f56fd5582e2a676016c77e4b0fe551257589c7012c94763",
+      "test_id": "CORE-INV5-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SIGNATURE_FAILURE"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 445,
+          "signing_message_sha256": "bfd10d2470d964d59accf7d73de2db93cd43532ecc507e3721764b687f4cca28",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 375,
+          "signing_message_sha256": "74db9ac46ffd43031c0563a2ab35f0c796473b8cd35ea5e876b8d04268269517",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv5_004_negative.json",
+      "source_sha256": "a93e2951bf4dffd5c524105de8363523c867822a7d181347245f8e0d7a313e00",
+      "source_git_blob": "d2e993e39bec096f64211da0836b83e638e1830e",
+      "pq_path": "vectors-pq/core/core_inv5_004_negative.json",
+      "pq_sha256": "fc8c9b0777c3e41c3b88c05db253823c25f6654e0b8e6df1b5af1e81f668778d",
+      "test_id": "CORE-INV5-004",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SIGNATURE_FAILURE"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 440,
+          "signing_message_sha256": "a8bb7478fb3b697ccbecd79ba0f9aebd97ab33a423c2406612460a5ca0ecdb94",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 369,
+          "signing_message_sha256": "cfd89a605962d3f8ee1f3c10d3d8d01084459ea212ff7dd9ced1cc6c946f410e",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv5_005_golden.json",
+      "source_sha256": "879299f463ec5018591424a4976315d89bb635a9a7b130998575f8ed070f026f",
+      "source_git_blob": "94139358c30e388d53ba31c4c27b72ebe229d900",
+      "pq_path": "vectors-pq/core/core_inv5_005_golden.json",
+      "pq_sha256": "513d562a2fcd17b857f280cd7bc0038db8d40adb670a94ea92847f98325c5299",
+      "test_id": "CORE-INV5-005",
+      "expected": {
+        "outcome": "ALLOW",
+        "action_hash": "75e8e48a67b90604b1b1fcbcbfa3382975e525ef7fe1ca8fbb4510aba5eb40cf"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 458,
+          "signing_message_sha256": "e81f8536f0a02e13586968c92b1d571b10259a629ad67ad1e118dd5d52cb87b1",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "6c211a954976cfdbad5cddb715cda7124bd99c894e3a110b5740a2deb2755d12"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "0442e26e8988404fef32319e0b3a52c0428c7192bae9fecb1765c2dc95a407a3",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "49dd0a8285a0d9ed9212bd1f61fb87f40733041c0a71fa06076ace0c23a3035e"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv5_006_negative.json",
+      "source_sha256": "138b36203e16c04355d6f0e07308cbf4e2966eb75ff82663ea2a4ac115919e75",
+      "source_git_blob": "1ae5826840215228398d1c86e37960603a3789a0",
+      "pq_path": "vectors-pq/core/core_inv5_006_negative.json",
+      "pq_sha256": "138b36203e16c04355d6f0e07308cbf4e2966eb75ff82663ea2a4ac115919e75",
+      "test_id": "CORE-INV5-006",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "INVALID_ACTION"
+        ]
+      },
+      "disposition": "DUPLICATE_KEY_PREFLIGHT_COPY_UNCHANGED",
+      "signatures": []
+    },
+    {
+      "source_path": "vectors/core/core_inv5_007_negative.json",
+      "source_sha256": "bca2a4e556d33fbabd68a4455966c984bcc88c4b524a9bba868fcae87d0507fb",
+      "source_git_blob": "2d0078a9d0ac1f41f9be81f8752fa619c94f66df",
+      "pq_path": "vectors-pq/core/core_inv5_007_negative.json",
+      "pq_sha256": "6ad9c77c68169ba2cd96cc4377c58dc9c1664f3737da5ffa7b7d62c5fe05b140",
+      "test_id": "CORE-INV5-007",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "HASH_MISMATCH"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 434,
+          "signing_message_sha256": "ecb0fff81753755befc51f304589f5c902b33f2987c2d78611eb05012aeac36f",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "567c27770235f9ef08e8e87c22e08536dd7e1a6d81c7287af89902894ab27a35",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv5_008_negative.json",
+      "source_sha256": "6b3669a4aeb6d5773d580eaaf9927132a25ce214d57a1e770a3087c269b0e819",
+      "source_git_blob": "bcfd1c227d0cb965e7cdd2e1d3e06d9e8313b511",
+      "pq_path": "vectors-pq/core/core_inv5_008_negative.json",
+      "pq_sha256": "4ae3e9a3f179a8ecfe9c78401462f269d09fc6c92adf0746f4649f0e96a2d803",
+      "test_id": "CORE-INV5-008",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "KEY_REVOKED"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 435,
+          "signing_message_sha256": "b24e610ff03588eac4dd8b2ae0b7e8276af12de290d44e699c835ac149a59031",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 372,
+          "signing_message_sha256": "35bbcd5833cfa987280ed245424d1df809d95bcf704c15a5b040a968da94abe6",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv7_001_golden.json",
+      "source_sha256": "5afd73d0767af2299e5426d2d6cdc1607ec2f6336bd504729592f11bbab7a174",
+      "source_git_blob": "194fd83700423a4336ae9fb164c46b67b42e5a7a",
+      "pq_path": "vectors-pq/core/core_inv7_001_golden.json",
+      "pq_sha256": "4cc53e4ac398eed081f9d171c61f09a701763d7ecf5e104c7636ba02a282fc9d",
+      "test_id": "CORE-INV7-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "action_hash": "c268d90d7614f062c09867a40754868aa10f2e4561a90061bc0109742824a91c"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 451,
+          "signing_message_sha256": "222bcd8d25c434974ea5707f4d52250100fd6469cc4b2b3d1f9764c152d583d4",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "11925ae2718f4304ec9928d4fef6909c4bdafb70e80432b45ec48f4293ae3119"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv7_002_negative.json",
+      "source_sha256": "e6f51445ecfd2c6ad6c4c7b2719a8117f8fffb3d2ea3cfa6ddf13f6798e035c1",
+      "source_git_blob": "b68773d4abff6e1f3347c53c519ff7b1b75cf10a",
+      "pq_path": "vectors-pq/core/core_inv7_002_negative.json",
+      "pq_sha256": "929694fd180105ecf58962c2c2bfb6460eccbaf648f0bbda090f08956aa3dddb",
+      "test_id": "CORE-INV7-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "BUDGET_EXHAUSTED"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 485,
+          "signing_message_sha256": "227561aaad6a59ed74c9301be6118b4729c1c2a5dc3237770eef282a5902954b",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv7_005_negative.json",
+      "source_sha256": "154b80d993659b5fe72f9dae2cf3a2c4e2a8dd217b5726ff1b182b72fc49ba70",
+      "source_git_blob": "04fd1132fd4b52f0591e2ec53e24ae8d9a034b3e",
+      "pq_path": "vectors-pq/core/core_inv7_005_negative.json",
+      "pq_sha256": "8b9701bf51eb93404173158d64e82d1b366f979b51ff6b07a9de7f6b79111d97",
+      "test_id": "CORE-INV7-005",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "ENVELOPE_REVOKED"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 485,
+          "signing_message_sha256": "5b9b6c60b0494fe5334391e3bc1d190dbaea380f20e1de4817db967642b571dc",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/core_inv7_006_negative.json",
+      "source_sha256": "758bc11587eca4164f9426f8ab95d3b1f9be79715db89ba092ef284824d8c223",
+      "source_git_blob": "93126e702c9a18c2ff3891f8941de120e561ff43",
+      "pq_path": "vectors-pq/core/core_inv7_006_negative.json",
+      "pq_sha256": "2a882ee1bc247ab2f6a02d011285541330300e1d5e2473722ee2ea48bbcc5690",
+      "test_id": "CORE-INV7-006",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "ENVELOPE_REVOKED"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 538,
+          "signing_message_sha256": "1dd5528cbc13b6bfb6223507a158b57ba46d32133ae2aebf503ddd51b7ea6d8f",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/runtime_001_golden.json",
+      "source_sha256": "f8ac84367b3c422097711016499de4fd047c41d974aa9e4586683c5778834a50",
+      "source_git_blob": "7a1f8fce4e5d4c3c8391bb0117935e53b7f37389",
+      "pq_path": "vectors-pq/core/runtime_001_golden.json",
+      "pq_sha256": "4a602305934855d4c2d827fb100d7062ce646b94ca27a86dbb265056b0d59f2b",
+      "test_id": "CORE-RUNTIME-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "action_hash": "75e8e48a67b90604b1b1fcbcbfa3382975e525ef7fe1ca8fbb4510aba5eb40cf"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 505,
+          "signing_message_sha256": "188831e989b0f1bac25bd675c089b780b03a0b0f9d95089bb8ebfc9e1aa5326b",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "ffe9daaed77a777a39260206ce48cfd67ba1d323473e3c5eec4d1bdf3587c7a1"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "baa09d200141fe75a624d12aa03a026f4bb5939b050b3cfb2349855667f90eb8",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "897c9bf152e903db650d8381c070af5d52b508b5739c2efc2060ac89fead271b"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/runtime_002_negative.json",
+      "source_sha256": "71d860e3af08d46aa44207330626a5a9bd8fb01ff7334cc94bcd3e3cb11a1b00",
+      "source_git_blob": "ed6e0838bf1e97038111c1a2a4293b1962bf2e7c",
+      "pq_path": "vectors-pq/core/runtime_002_negative.json",
+      "pq_sha256": "e67f5e83551ede247b9132c4cb9b941541a2177048d94772d217d9a2bdb15110",
+      "test_id": "CORE-RUNTIME-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "CHECKPOINT_TIMEOUT"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 436,
+          "signing_message_sha256": "bcde1400be484e5fde8f7996a245cd54926f7fcda4ba185d46953069b305e842",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/runtime_003_negative.json",
+      "source_sha256": "c0682194063f6de209eeed5cf227b66d74a58f9e0e56f7d0cdb6dcb4dc85512e",
+      "source_git_blob": "4df1ddc3c2e8c22420367b13aeb607ba96a571de",
+      "pq_path": "vectors-pq/core/runtime_003_negative.json",
+      "pq_sha256": "c9f44db717d52fbd8407b00056a3c42efad0914cde16fb8ab5af611869fa2e2d",
+      "test_id": "CORE-RUNTIME-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "HASH_MISMATCH"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 445,
+          "signing_message_sha256": "c986c5ac7af823a7d02b3963057cc93e23cd2bfbd6fb9bf85a5111b6c894017f",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 425,
+          "signing_message_sha256": "52fac5ce802c2924a89ddc4d73d2d778ec0a27f9f0f7c3c845db5d7a6fcb0d67",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/runtime_004_negative.json",
+      "source_sha256": "2ca822e83254d9d14a428d502781ccca4a7d7c66299992f04a7e54ce7a2c583f",
+      "source_git_blob": "688132268d8fa93efe06a56cea888b6e200814d1",
+      "pq_path": "vectors-pq/core/runtime_004_negative.json",
+      "pq_sha256": "0ff1fe785ed07a0a8e6f6c7033a42d52586e474e27a7308ac6b6825f24cd542c",
+      "test_id": "CORE-RUNTIME-004",
+      "expected": {
+        "outcome": "CHECKPOINT"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 439,
+          "signing_message_sha256": "b01a87861309b8beb92c6f1b4aea8c9d504caa4ffcce5f7f5ba983ef3526582c",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/core/runtime_005_negative.json",
+      "source_sha256": "c4344e96e52023b05973a53ce5636d48b406527a7d59eedeb897471e22fabf5f",
+      "source_git_blob": "bd7ca25ca3ee557578122f38802cb4b56bcba7dc",
+      "pq_path": "vectors-pq/core/runtime_005_negative.json",
+      "pq_sha256": "a1a17f22aa8a6bb9e16c7011ee77b7541c5565f43b432352f9b26b2ed7d2b0b8",
+      "test_id": "CORE-RUNTIME-005",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "HUMAN_RESOLUTION_REQUIRED"
+        ]
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": false,
+          "disposition": "INVALID_REPRESENTATION_PRESERVE",
+          "signing_message_bytes": 443,
+          "signing_message_sha256": "0a16c23d8e55f30e99974f5be96c9638977404e452d126fb0e455af95b21e384",
+          "pq_signature_bytes": null,
+          "pq_signature_base64url_chars": null,
+          "pq_signature_sha256": null
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_001_golden.json",
+      "source_sha256": "512922bd9926cb8b46224f784ee4dc817badee77b6f12fa9471f30a335811be3",
+      "source_git_blob": "026d16d2e18fd9e380dcb3e250e0830ce67ceb80",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_001_golden.json",
+      "pq_sha256": "ddd500a038517aa4c70b6c13c77f1ff6d615d754db0d3e19d5bf3880b9c67268",
+      "test_id": "ENF-HC2-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "8e08cb1cbe222b380f072eec9e92c56961f7d5590585cdf6c24e16f2b2e01abc"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 455,
+          "signing_message_sha256": "a492071b914711d49c32aef377b2847bafb086588486304391259cc46e8d2f4b",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "c55d991eb2018f0b19fff8d997bb7f8936f85e03dbbd521745d5204066fd53c3"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_002_negative.json",
+      "source_sha256": "33f0e5852a1c7db85cb79c1670b33cf56ad7c378ea6e661fa0b52d193dfbee72",
+      "source_git_blob": "3781449f3a61156a0f19ad8520c042a78cd39b39",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_002_negative.json",
+      "pq_sha256": "22a3b5d33b540b9ad6086ed53eb4fa488fd2806b689bb58dc8ff17ef5df5d881",
+      "test_id": "ENF-HC2-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "f67ce4fe60c5d30d62f22117e2ae53634a04fa4fe1c03117a4d7eed3f10fe0a0"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 455,
+          "signing_message_sha256": "38e6f2e12b1a7732d155897be887b9aa002aa7a4ba90962fb2afed0e4c5961bf",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "93dfb30cb6a8f8f0d9c23aaaabe88df9f85d9ef7438d58f4d2ac27433ff6c493"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_003_golden.json",
+      "source_sha256": "8198f0d75b362398e374d649ff773b897af269c14348d8d75522149911e7edf9",
+      "source_git_blob": "577ac39d7b83f0aa1687d45c87a015d9bf57c7b6",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_003_golden.json",
+      "pq_sha256": "93a72c6c48fc192a7b7a2e995a830bcf3a2b7f6b674883193e1bb0fb86c96f48",
+      "test_id": "ENF-HC2-003",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "0edb7ba8719b2db040c2de24144ccc51d60390f2c2b7325e0d7ed33d725ffa0f"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "f6dba1e1b0c087550ef996d96c26b808974a00d3e73d17f7d31aa21afb0fc557",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "ec7a98495570724bd3321a398e41c657856fcd88fe95d56cf60da0a2ec43da2e"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_004_golden.json",
+      "source_sha256": "55cf1cc0a27e58f4239001662137772988b5f1dc28860ceb37adff25cbf41605",
+      "source_git_blob": "72e3a88c6788c93b228622dbe206ea09c200d99c",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_004_golden.json",
+      "pq_sha256": "1698d81eeda80ba483454c197b082e06b2928758d436c769cce816c5554765bd",
+      "test_id": "ENF-HC2-004",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "3eb83a6a18b3aac6a17e8e63262171e71de0ec7007cf713bc364c652cf4b5b19"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "c33ce05af5c350564000911a28fecfee0e41429b8c380e00d92be4595be7193e",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "181eca7eddbc64e68f4e2e01481a9875bc028b87088184e1f924eff72e73cd17"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_005_negative.json",
+      "source_sha256": "83b72299b4c232bd2eef4c2a12b6acfa17af9bc50a2a839e9f61b8508835f8e4",
+      "source_git_blob": "dcd2872b13cbd46782c61c426522bb68e276e9e5",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_005_negative.json",
+      "pq_sha256": "ab9f0bc3ffe6bf43300d0de1ceb96ef72d94c8fccf000e7c7c22014754fd0721",
+      "test_id": "ENF-HC2-005",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "15b05739e783f6c5157dd77116ce698b5a0d8d98b26076a7dc337b6f9e24760d"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "557c56bc254c40a508483f3055fc672e679c17a66fc1ff680d54db0c094c9f78",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "e1c3a3aad9a4a2148a4ffaf052b622d149f4eb2d545b748b4b2cfcf2993944a0"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_006_golden.json",
+      "source_sha256": "2cf8fdd35bf70f3d188bbd6a66fafb7501fe5cbae27fd8b3695b20d6a8c54a89",
+      "source_git_blob": "c952ea010b4df55df855b3e5e4be1cf128e7e7aa",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_006_golden.json",
+      "pq_sha256": "9452f4988b8ae44ed323a7a8402581ecd40f8c07cfb527a905b8a3ff78ff56a1",
+      "test_id": "ENF-HC2-006",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "94efd45b9d6a06d54ab43537407d3d8a948b3e66e4ebbfe7ab3e466d9f0f703e"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 459,
+          "signing_message_sha256": "69cebc6c35973f06af10b30a7e4c09df540056abc6ccf831e10534cb02b6f1db",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "2316bc1834bd8c130e490f6cdfe3dc4b4afa10170bef724c50132caca819bd4f"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_007_negative.json",
+      "source_sha256": "b9aac192aa104734ea854db753aa10e3c042baf2fc56d196afa32ba778afba56",
+      "source_git_blob": "f5934556cb2a43cf683e015b5cd2529d138a80d6",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_007_negative.json",
+      "pq_sha256": "1338629bf905ab8ca48df7cc1124a88ca803332b0a94e160db6e162448afa0b8",
+      "test_id": "ENF-HC2-007",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "90e11d28fc40e30c375447be704046d2ce4e525fc2c5796561192c886047733a"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 470,
+          "signing_message_sha256": "b4a7ab4cb50aab6177f6644fa8b2f4ca209255c1ebce70fdd412747ef12e1a71",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "3b28337fd4cfa73af26d5c17379a06b3b6a2be7e24aa1b0dedf37af7836c3862"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_008_golden.json",
+      "source_sha256": "dda53941eb32f3922baf2a701829dd3e5f8b01e58d598911f41e711e3b581756",
+      "source_git_blob": "db6d66a74f66598969e7db60ab3792465cd91153",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_008_golden.json",
+      "pq_sha256": "546875aa2ae04a4926d652e520631f3d29cefbbc8fe2c2b6531094918e6e1602",
+      "test_id": "ENF-HC2-008",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "a22598a794d0fa05a98c44b1ab63bdc1b94ac96a54aa99be05e6d2d7de0ca008"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 470,
+          "signing_message_sha256": "b773c153bcaf9f592b15b6433545ec5f21c0eef59f2e5bd04114ff8f88051771",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "92404ab833dbf69864ff0910faf501880913639f3661d49aee1c4a1b43a1465a"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_b_001_golden.json",
+      "source_sha256": "9beeef73887d2e560f31b56f42cb5e4911ed9191e828d5bcc22dbd42759b8cb0",
+      "source_git_blob": "1461aa202599e264a6ee515fa2f2d315301a3f7d",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_b_001_golden.json",
+      "pq_sha256": "d1a74046577dcbdc406f412884e1c6dfe711d0216a6d9992d3b1f92c42937a34",
+      "test_id": "ENF-HC2-B-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "eb5c469b887f4a0a7ca6661f0b946c247686ddbe04864a0f70ff275c635363f7"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 454,
+          "signing_message_sha256": "95d34fba77bef55160372e60fb55df42cbef918559819fa9446ab2c51761d554",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "817bc3b7126df5d1b12a4b38d4d52ac7554992e7ce0d360a3e012549539c109d"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_b_002_golden.json",
+      "source_sha256": "e63246e622309cecffb2922831e24d51746ba8b8854e1b85e95b5c3817bbb15b",
+      "source_git_blob": "767834d11bd8a3ba799b43c3ea94936bf9b1eff1",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_b_002_golden.json",
+      "pq_sha256": "50c025d757aa84a27e88d58135d39df65d60f9edfec72dd1dba2fc79a4d48692",
+      "test_id": "ENF-HC2-B-002",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "fee75f0fd14ec579fa45377245f26305fb8fb593b7952023afcf3b57d5a26824"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 455,
+          "signing_message_sha256": "e14d78481b861abe6d6a30e06c1978a491af144b90669853338c3601618cf998",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "2e6254ab2636d0821539b8b150f1352882f98b567971b6ab29941a4e4d0d2c33"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_b_003_negative.json",
+      "source_sha256": "1703ce98ecfc0e148e7d19053db9edd73a022063cf78cfa2a1e9fa6eda340f9b",
+      "source_git_blob": "cbbfd389e2ee7a7d7ce88c6787f59c4f002206f5",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_b_003_negative.json",
+      "pq_sha256": "e5b26cfbba7e023a03b01753638ee51ecea602938acccc26dbe250dab7421859",
+      "test_id": "ENF-HC2-B-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "7e634042ca66c10c99ecc058d1695474864693e3fe89203ce78e4473931bcfc5"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "84dd31cf0fc570a4c9597dd94273301d9167f9d90ebccd61b324f2d9735cfe35",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "cc6026dbadf5ee1d0314c22dd3c3c1a1faae38748d20fb423ee1c722d5998bc0"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_b_004_negative.json",
+      "source_sha256": "fd6bfddf2086af0b6e8537c284128b27c2d2cbaf3886fd4ade21c384445c5e74",
+      "source_git_blob": "5e7cbca4429d89aaeec0da7e8bc0c003431cd48a",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_b_004_negative.json",
+      "pq_sha256": "f34e345127e129ca82020e613897759a110195a138eb739d0af84c3184434b25",
+      "test_id": "ENF-HC2-B-004",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "68bed078ea7376cdeecb6208b613ccae1e0c8b9a7fb6fa1782e39769a9a5d21c"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "8dd80c8008da213c76359ab41e77f00885a49567aca79efc45b3ad03abb469e9",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "b032e96bd390d8a0e6d8c13e3e6cfb0b27b2e5d981136eccdbf216dfc7e062d8"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_b_005_golden.json",
+      "source_sha256": "181a65cd5444b51e3158b9880c3f3bd21490dc69776be111f87ff0eea6a11897",
+      "source_git_blob": "4c9ffddad4ba14f6b18d80a29b4ce3a40754497d",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_b_005_golden.json",
+      "pq_sha256": "1ebd6ed741200b944611a960633c711c471449d26dbdb0c19faf7a1d2fb41552",
+      "test_id": "ENF-HC2-B-005",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "c1c2a60a078ba599e21d9e8f3ee56f9ef0592a4c6ac98275c9dbbbef3db85461"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "d75252aa9062b3429bfc84b75627e9f03d39e369944ef8be5f889df4231b1507",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "1ac0e3a00eeda94c5ab5f3e6023897021351d5a7a2c9f60b4e751ac07b48df02"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_b_006_golden.json",
+      "source_sha256": "8a486f28d9b9c76e7e54624ad6246fcf3f9fa721093d34f38ab77abab8c0a175",
+      "source_git_blob": "968dea3ed40e11a453de9e4786f2398e8746e391",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_b_006_golden.json",
+      "pq_sha256": "673085263a1658c53fd67632f8e6e4352e85c7af0507a67cbf9c98497e1d6278",
+      "test_id": "ENF-HC2-B-006",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "6a964a58787af3ec20d74d0c840de3fd3632dcecbba8111d2e6dd80ce90ac23b"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 459,
+          "signing_message_sha256": "68dc495332b9e70b59f9783f43962f1974e19060ea4039f39f61b1d7c342aa6a",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "afbe3f5a79f4c96668c1c530215634cc4aac69abc035c2ceb9c45ce1ba4040fd"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_b_007_negative.json",
+      "source_sha256": "e8625d61eac8d4e82f6504254b163aaeaa1d4a74a741e6b5bfa42f4dae3a903f",
+      "source_git_blob": "58e2073fc2627f6e335753fe79a4efc6375d94ed",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_b_007_negative.json",
+      "pq_sha256": "46556f258c268bd41b950205e5de2386b720f4a466e8eae92a1d9202ebe06411",
+      "test_id": "ENF-HC2-B-007",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "a31249b08feb4d2451ca8e1150bd610cab9f8bb31f462f027aba8d8d9baa1d82"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 459,
+          "signing_message_sha256": "f6cf281f8ee73900ce390a2e3a12e6435ec069a7b73ca343024400853d2c5bf0",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "669da74bd06197002edc4592b2778275eead42d98f9101cc73e7e9706ce747e9"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_b_008_golden.json",
+      "source_sha256": "d1f7220a27de999d257a47d11effd8748c4593f9109abff2c2c10c86f74a6ab4",
+      "source_git_blob": "6405c6e2a3e267d4a4217c4532fca0b2f8a95629",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_b_008_golden.json",
+      "pq_sha256": "885aee35316f53cefa8647c70a194a1830ba81d3e07e350fab2362b7d2f728c7",
+      "test_id": "ENF-HC2-B-008",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "d7fc0b1943ab4e47208f7bdedf8930c3dc43ab0af814cb4a5293db7f180df688"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "5f814252b21a01579ffd39b96c68be934cf662d166ae6078ea4d9ab178f4618d",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "6b675a146788082800b7021d313f802589ec9ab2b9c50085c52976360bb4c4bf"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_b_009_golden.json",
+      "source_sha256": "6a3f930c0180f1104381a5d760490ef435616d08bcfc9528cf9ea497752c51ee",
+      "source_git_blob": "c5906824b24bfa3618296e8f24e9682a93dc84e7",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_b_009_golden.json",
+      "pq_sha256": "9d90bef820fe9ec8267321a1671f16f52cde0719600035f37beae26d5dbfb599",
+      "test_id": "ENF-HC2-B-009",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "ed560686f5189473a5cf39defebce1f773cd3626c15de995610a7bf86caba704"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 459,
+          "signing_message_sha256": "4cc0c6f2799d88c7bf11e354b9401bed0af5f27071a5e169469782b1e6027ae4",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "b56fa23c64719ad5f9490525074188ed73285f33c13b854c9e9c65196e2f7c6a"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_c_001_golden.json",
+      "source_sha256": "0462f646ff3f657585d82258e36c9c58e98478ce13d28171c2edeb079404f9aa",
+      "source_git_blob": "da3fef46cf1101bb751cb84b94e9e4ca18071235",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_c_001_golden.json",
+      "pq_sha256": "1e6379f26b546230d1366f45b7bfa343ea8abae6658b5aa36b18bae88a4429d8",
+      "test_id": "ENF-HC2-C-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "f95794e9698be29d10b59f7fbedbceee9842962d030db61a001caf4fb5995e52"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "06d7fe612f10e428c8267f89678eebfbe80656436a1a008a99bc1ab851806f30",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "18c625b5d9bf20b8e4f2f6d9b6b24d0ef5af9c1a5eb54cf5d8e15c2950adac43"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_c_002_negative.json",
+      "source_sha256": "6fc12f200952751562fa6fee760568f5adf87e8fc197b602691b5916a87dc39a",
+      "source_git_blob": "e8bc5e433357567bb93e28451483d1eba36a9e61",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_c_002_negative.json",
+      "pq_sha256": "b0a2f0eb7973f008cf4f278741f78eb122a93665309e9603e761e99ad968861b",
+      "test_id": "ENF-HC2-C-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "7fa63ee9ba70f996560d68397e4b411795af4ee78f7372781489573f6de970a8"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "fbf2585244bcaa1b3a5c5ab41041f7e37ac4838bb4b130d86a596777270528fa",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "e43383831409363313f9d7a2bfc54031787e68ef0bedff201bad3d0c33d3c712"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_c_003_negative.json",
+      "source_sha256": "08b0b3232f2089b4945768636a82ee17e4b4c30efe0c5738ecf6868ae0b71302",
+      "source_git_blob": "1d08579fd531e61aa3870c2b1d15576f5a5f942f",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_c_003_negative.json",
+      "pq_sha256": "d7cad957095c3b0dc3496fc617c35e57aaf25ac255489a84bfe902fd1d17b5b9",
+      "test_id": "ENF-HC2-C-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "6e8200e526e552b298eff353b4727ead1fa87fcbedf506d0e3bbcde8d036bf46"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 455,
+          "signing_message_sha256": "30f23dd3a14997cfbd8944d56143a1cb581e750c6105aebdbb41cc67c0d45d19",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "4f989839529b107d671f9209621f79322d73d1e08b1d2f7c67b7d677750e6a0d"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_d_001_golden.json",
+      "source_sha256": "4634074dbf0751a5b3de2df13bce1361d7d5189c627fe95fa272a152cb4cbf9e",
+      "source_git_blob": "3df4c9d3f9143d3a5aa94a47c6b7c5435be1dc98",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_d_001_golden.json",
+      "pq_sha256": "2fef1165d005fcab537a3df5a34e6b8835c0b88ffc6e40d84f5908218ddd2591",
+      "test_id": "ENF-HC2-D-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "53e0509658ce1b38ae93ca8ddcaa228978e725418a1378be0de5ce0ef3c80126"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 453,
+          "signing_message_sha256": "c2c3d3ba313c429957410a4bab99130dd6634ccf328ccaf32af40e7b41261392",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "abce5d371dd38072827d2909fa938d670a631e392c2ecda563dd5d0ae5f4123b"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_d_002_negative.json",
+      "source_sha256": "65c817d651a0ab1d5811da4d0fef751a0d2e998209d5c15191765f5f56f44436",
+      "source_git_blob": "f44cc7a1fcee74ba57b335fb7f3582b8a43fc76e",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_d_002_negative.json",
+      "pq_sha256": "50fcd7ca4084182ff3bb2b7d2943831f0066364e530f0c015e7b47df1d6109ae",
+      "test_id": "ENF-HC2-D-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "be690067d8b37ff854f78507912c05f2a2af20de487db0a4866241deba8d14b2"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 453,
+          "signing_message_sha256": "d34ea5f6e9396cc0fa0acb932f0a12cf469ba449580a8a3f637b2155e2cc2287",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "453525f0408476fccbace34bf6f5d9a30672e9cfc7c71ab9226ae86eb8fcb5e3"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_d_003_negative.json",
+      "source_sha256": "f7ec48ec8e5605d937433da3abda5f07ef465238cf8041d66477119691a3fbb1",
+      "source_git_blob": "4f59a8cb2896571946f6902d1a8698cd25f8e919",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_d_003_negative.json",
+      "pq_sha256": "c3ebb182675d23f19aaa1b55f4306289a265d9b727b538523043ce97759689a0",
+      "test_id": "ENF-HC2-D-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "0b0b94ee2bdc231a594cf210dd9ce3671a9d989d48178b63145513a568d10eee"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 454,
+          "signing_message_sha256": "a603429a4dd1722bbbb29f568d5e30b35294e190c141e5bf5c816a00770d6896",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "0779a052909e3cbec2068a00fb9c6f7dac5fbc045ca8b0f2ebefea89a988f838"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_e_001_golden.json",
+      "source_sha256": "16565a5f14705f8ab450ca9028a45a9fa59b81bca52bc46236afdcd2b3b32770",
+      "source_git_blob": "684b88b952baf61c7bd9308db11a777eb9f6cb61",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_e_001_golden.json",
+      "pq_sha256": "aab1dc79f3ea57424da884a04b80b88fa3f36fd80da3a535a5239a7d886ffdf3",
+      "test_id": "ENF-HC2-E-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "2a5f35c2a36ede5290eb1703fdf0a413fa79f9fe1b7604e0406af88f8085b3d6"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "cc3be313b922d33485848d8919c634560fa5446bf40d17e3395868ff2ef48dce",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "91224025c0fe859218e35691185ca20b539ef4c2e8f7a06ae419faee801e2dae"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_e_002_negative.json",
+      "source_sha256": "fdffb8ca310c150c689e840ef097c01eabcf2eab59a1484150c77a76a2ed2a24",
+      "source_git_blob": "6e9ec7179edf87b2c8a0fad2eb33b70d3be61e12",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_e_002_negative.json",
+      "pq_sha256": "fab399509d8bd211465d6f266348eeb75f983f3f001a7c7dc2110d11feb0e07a",
+      "test_id": "ENF-HC2-E-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "a84ef2d6678160600e73671a7f3016867f26554b64e27c11deabad36cf526ea4"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "30aa6740f5cdbe988830a08a3162b1df783a4435143f94d4b0eb2f04f23875be",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "35e81ba1dd8594a1bb33cfcc753d0ec509dd06e6966a8e6e1075438b28b4b9b6"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_e_003_negative.json",
+      "source_sha256": "25aa3c066bac868f9684f0d6200fb050a23fef2ee96dd5d95f39b9c17cf1c03b",
+      "source_git_blob": "4b22ab44bf15b1cb29b2ce7e9327308e9165834b",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_e_003_negative.json",
+      "pq_sha256": "c0552c4f7d755c4ecbd0b6f7532f0a29176b37ed2ac1cd78041a0f898797e2a4",
+      "test_id": "ENF-HC2-E-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "7df345baff38fc645e90aeaa78345e0d68d035836c9781f11dc1babfe7a41065"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 455,
+          "signing_message_sha256": "265d12da88bb50bc5d22028773f1e5f9911b1be02d1d475a457e5e0cfa6f2e55",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "18fcd211f95fbed5e895c45e849f50880edad018937ab0940de7121bb642519d"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_f_001_golden.json",
+      "source_sha256": "c2a2d85c3a381e0b1fee5747f23a2bd70dc65c793aabaf63c1a2d75042d53e84",
+      "source_git_blob": "35d614ad54156ae6e87a984907e772ee20b02b33",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_f_001_golden.json",
+      "pq_sha256": "88b6c64f129b26dbb57ebe238ef74c4873a49cb16c1ef0802bb0c58c431768f9",
+      "test_id": "ENF-HC2-F-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "3c14d658506a6475d47612793308669a2df93ec29839d88edb179249ef8cfcaf"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 454,
+          "signing_message_sha256": "d348bd77e1de3ec0cbd1cd228151b57cc66c12bc96b7605857bc0f24f1bc79e5",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "c8ae51b8629c07c7ba02ef52414d9af848ec7c002cd290db13ffe513027f16b9"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_f_002_negative.json",
+      "source_sha256": "f2995ebe53a6927f852caa4e2a2674916f754524b0d34c10afea495c680ad477",
+      "source_git_blob": "5ba42d10d8b82de7ecf9bbbb8cd9ca7def601064",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_f_002_negative.json",
+      "pq_sha256": "fe614f3ad463eebe0eeb1bdde8cf989b15cef3120381654ce800afde7a852f66",
+      "test_id": "ENF-HC2-F-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "173a7fbb892a91d145b46c90dd1bdc51563158f489ba6989cd74ba2457f62c08"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 454,
+          "signing_message_sha256": "f6ef504f3b7aa4bd8b6bad247dbf86669a3943e47d49a021c1b4cd4d59bd53c7",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "c64f2d726724a309bdcf8099184ca9e7f0e95c446a457015e665195797b186fd"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_f_003_negative.json",
+      "source_sha256": "2a753cd14f7eabfbe09e0bc37edbf15757dcfc23a50f94572c8ba6ba739ad8f8",
+      "source_git_blob": "9888a9532189a301fa60f0b8702068cc0b92bcaf",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_f_003_negative.json",
+      "pq_sha256": "914a375c0d5b399e1c6f54caa3dbc794cc33f460869b5a61d3e546cfa67d456d",
+      "test_id": "ENF-HC2-F-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "11408dad534c7397b9cfd9b5c5c83e26b9f2ff2352d865c1dccfea6c3e388ae6"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 453,
+          "signing_message_sha256": "4ba472ef14b96e257b4a03f49cdb5915642d2f96ccd672612da41e4ce48e6c2e",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "746ae822cc0a110a1745f12ef5e332a2a7f0c97d72767d445c6f5193a7067ed7"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_001_golden.json",
+      "source_sha256": "d7cd170323c75cdd4a2516ee3672e784353b364ba3f44d112d77b5fee23e0997",
+      "source_git_blob": "df224a57f2d5208dd60198b842d4b8e6a48b7b98",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_001_golden.json",
+      "pq_sha256": "e7db390a83e4e78a29b035967c57bed33af95d73205c5c0d1bad5c34e6d26438",
+      "test_id": "ENF-HC2-G-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "9704ae2f16a041f3e6469c40437cd3fc86e16d4353c8a75899c8c0ad9a4473a8"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "c7205726241b52f2420aaef8c53e87a3462494a68eb1286e97434155125ca871",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "45522797ce007f14b67e02f70e11fd04e62b0ee0783b462dd558cdf5d37228d7"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_002_negative.json",
+      "source_sha256": "4f3e0ddd07941efeee09f2ef9ea75a9da63a5d3fcbca0148030eef5737e8309f",
+      "source_git_blob": "d20ae8342903d94ca6bd1af08d2c3cba29bfa26f",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_002_negative.json",
+      "pq_sha256": "1a3567ed807a1dacb227f234b63272a4e0a3700da86f4c2235e9b5f34ec08294",
+      "test_id": "ENF-HC2-G-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "74c04f5819dc454ec872fa49b90091380637a4900db02c7537d3a12b11f9c8c5"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "7949c07c5ff0cfffd7874b3f1b863e05b7d0e0de82898afd339f8e1d6f86ef58",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "d21871d454fa39c7d79364db9789b27834fbfcf0edd3b63fe2e0f7bc7caf687e"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_003_negative.json",
+      "source_sha256": "285b31911dce131b5848775585bfeb788be7c96ce5a861792c8c5b1c91f9ca79",
+      "source_git_blob": "0939a0a2dd58160769929853c407361b9ef733f1",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_003_negative.json",
+      "pq_sha256": "c00142eaa74ee9899ce12b56d7af1594b4c71a430547c13e4bdce06573cac00c",
+      "test_id": "ENF-HC2-G-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "278c27eca411f10c31ca8cb51dfb853514b7de098741c4fe4324146d20b4f496"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 458,
+          "signing_message_sha256": "a439a77fcfe002adeb3718de324a4cebbc8f5d171c3b2f5fd05e04df7a61e4c7",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "0114b805cb18a521859406e3c937417fe192c20d1dab8fa624b228b9f32cfcdd"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_004_negative.json",
+      "source_sha256": "3356bd2efdcc7bea843086fec4f3935de842a645670bf376286823a3cc439489",
+      "source_git_blob": "90d390fb7485055c257b491415023dedbe201af3",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_004_negative.json",
+      "pq_sha256": "2b945167d43aff72f5f62311b0716b3593ed523f0d3017a06d8fd27fc41b0e2b",
+      "test_id": "ENF-HC2-G-004",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "7ec9802ac6bbab319bd498b10f7f762079b09a0fd687e216b9ca860b22fc1b6b"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "cbb65b5db059fcb5b591c4667b33e546b72dda1bec57295a2966927d8d9f14cb",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "41e30f72d3143549265083c69117f88aeebe2987b39abfc853511fddc1bbd850"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_005_negative.json",
+      "source_sha256": "86534bdab4fd83202ee1eaf2778e70aa8f0c07e4ac0661878d91b4fcd22bf14e",
+      "source_git_blob": "9cd8a288653025ff5c7c87578d766db580ca6e49",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_005_negative.json",
+      "pq_sha256": "1c26d873ca260c2a689262f775b73eb861c9c85271602a611e0696a42eb9c062",
+      "test_id": "ENF-HC2-G-005",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "c1cd80aac5cfe4c965680c49a3b012a53d462f986fa4120b55f068ae29c2fa54"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "f6c5a34992a6dba9c925e0ba7777e2db72cdd1c0d20010433e36add50d38a98d",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "e2b068306e97e235637ff0e49e773a0fe92dbd6a963eeb1874c7b2a3b388ad30"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_006_negative.json",
+      "source_sha256": "4c1ad0ad6b361e1d45435f9c7908b7ad4cb3c424f5e4b88b39e857e7fc544ea1",
+      "source_git_blob": "fe2e4284f417bc2c8393186a0925284f6f489991",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_006_negative.json",
+      "pq_sha256": "2467ad351a9e7f6de22c65f1f7671c3b30fc9cb9c0f8eb326b9cce6586fe7908",
+      "test_id": "ENF-HC2-G-006",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "628b82d538d43087da3a0761946036c7029f0e11871c26f7f5de297b0a9a4011"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "dcc7685cf90427af00e003d5ff1490245fd00b63b0801681d7e06df0dcce1a6a",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "dfec31ff3584a6fc4b1b8a4cf95da7a523fcc1c889003e4da76da91c800ad529"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_007_negative.json",
+      "source_sha256": "35aff77e0e557dcfd58859c1a32c0929ed32dab8a0d3d4103eca73ab2a8b09b9",
+      "source_git_blob": "2509ecd12b653099f8444b9d69b0a9d2f578a401",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_007_negative.json",
+      "pq_sha256": "41249696c3635e2175e3a66d185db4cb042449f572457855659e8cb22c59cb66",
+      "test_id": "ENF-HC2-G-007",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "56c62cd5f32019e272e305665c79a3b8f6a8be97439d9f4a1d5efe06354deeac"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "a5523a2f35bb604b5efc2f76255d93f040dc826c124cdad8a913788a5adf8bec",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "3a31b8ff46395ae3138c039c225d1d5f3d11c5d718b04cab8812099b7ca95e7b"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_008_negative.json",
+      "source_sha256": "0a3fbd653f6f1f03ce0660c38d8cb7227690dac02f00f79e6204529d229effc5",
+      "source_git_blob": "f61b73511887aa1ba0b6bff4e631acf0d839b71e",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_008_negative.json",
+      "pq_sha256": "5e991937451ef5852995a483070a7b7c6068d427e6eaea7ec8c7120a41cc7f6a",
+      "test_id": "ENF-HC2-G-008",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "adb723abfef5dd699a8cade540fe48be2fc6b6d75a40941ef7213426c37d885d"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "8ebc437cf5f67279efab3f786d2e0836958e1fa21e5ce51b95587a303079b6a1",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "300d617153d47f7772a820760ff77a6678c6a23c4a931450f64458253e3eb22c"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_q_001_golden.json",
+      "source_sha256": "b19a2efe8e4184cbc9fd3372578ff3be9ddb9915fc1cc766f35dbb1398c4abf9",
+      "source_git_blob": "9534d56428c30e4cacc9c1c79672b08dc2b9f632",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_q_001_golden.json",
+      "pq_sha256": "747c14962e1b7dd654b3218c7c82704ba4e815a0043dc33cd41d1060ffba75b0",
+      "test_id": "ENF-HC2-G-Q-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "245a1c61ec4d559cb0db94a454cff2a7c132b6414a4b3f6502ae0ff2b21a7bc5"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "1855d0e934f78a8f8358ce5271b0e945d7839c6c1a9fabd113f2056c8bfd87d2",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "64610adb9b0abfe8ad66fdfd8e57f6975131dcb863c6141a430778b3c25c1004"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_q_002_negative.json",
+      "source_sha256": "1490bfca65fb035918e826e4e0641797ba4988fb1718f9c5ecdeb13a19ef65d3",
+      "source_git_blob": "0448dd39d2dd0bfc1fefbc42ef14708606891190",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_q_002_negative.json",
+      "pq_sha256": "680e12c0e490a06f890eab241428276fc3324c4c0d07835d77f67788f36c1ad6",
+      "test_id": "ENF-HC2-G-Q-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "1caaabfb14f7eb6af1a450a58413eb0b342723d05b4252e049db5707d7263c69"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "202e104c92c2b1c1f2b74f1049a560191d0979a10c75da9fb228016d6f0a206f",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "f02946cbd8b16cf120a9c971203364e43ee084195db5e20c08b36a281ccafe58"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_g_q_003_negative.json",
+      "source_sha256": "d69c1b669e0827ce2f1840b8c83578ae87260d15253727f358d4af9197c016d9",
+      "source_git_blob": "220e81128950b0d9aa31aa6519d297c465f7237d",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_g_q_003_negative.json",
+      "pq_sha256": "65843f22cafb0266c3204579daf44334b41ae99af050bd6eef3b92c9f00d6ccf",
+      "test_id": "ENF-HC2-G-Q-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "3dc0f2546da5ffda6868fc49ffe072c1146c5dcf3adbdba13b058d573b831a4a"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 459,
+          "signing_message_sha256": "0a84da532de358c61d15bb64ac44a69593dda812de5038715ec5e925f2c19411",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "ee6bdcfe36f525f9ba65e6a379f6979b5a9e871a284ad0ac9539b42f4df0b70a"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_h_001_golden.json",
+      "source_sha256": "7cbf7178b6451b8515906c4544e5096b0d834b4c5e54c57f72c61e3558a0c3b2",
+      "source_git_blob": "28353d66f185571596b0fdd4cc993abbda952c5a",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_h_001_golden.json",
+      "pq_sha256": "de6d4f05cd2a51d4035666a234b47441bd4490fe11ab9554f83a1b5a8409a9ce",
+      "test_id": "ENF-HC2-H-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "f09874b5326acdc1ac3ab75a714b6a67635e23fe43d5e1edfa0169f304d893e4"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 461,
+          "signing_message_sha256": "6d18246883a6440f4bef855ce45a406f41ed431d7ff8409f7d985d8fda36abac",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "1d5e9fbf434b298faa00505978b9bcf04ddf96a6ead1128ca73e8fa17c54982a"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_h_002_negative.json",
+      "source_sha256": "02fbb9af3b83878c86285f4799f92dccd6af3538d0e384f5b2ad0333eb9b6d07",
+      "source_git_blob": "980578df6016b3f9243012ff4c6af195a72a57eb",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_h_002_negative.json",
+      "pq_sha256": "ff56608eb612eec12d84fbb77801452339341136d48b13e82626c000cf224e9e",
+      "test_id": "ENF-HC2-H-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "2f14b6c31782f6dd7005f9f996b9db838fb1dc8d572862285583a4139472d23e"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 461,
+          "signing_message_sha256": "b1acc50a6f707e942114ecec53004c2070daf4d80b429181ed83dd2307e2f62c",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "ad75f0b6ab26dce54e5ced30bb06b716d3316912f4d0e361623a84d61c326796"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_h_003_negative.json",
+      "source_sha256": "47d75bd746e74a9605066aae14c27ef1b51120f0b7e1830c0e4d8179e86d51dd",
+      "source_git_blob": "735a639fbd56c47856693cf765583e6d2a14189b",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_h_003_negative.json",
+      "pq_sha256": "e9c64c897821050fe7892514cddbd52df677196919ed644d4d301b07a7838c6b",
+      "test_id": "ENF-HC2-H-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "b475a5f0a847666ec4c9fa5b3c1b88332b9b96f7690c555d4297c0188618cd6f"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 461,
+          "signing_message_sha256": "ffe59263b42ab2e55b30fe81f5d49f22a26e190ff62aecba49b622e10bc12045",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "929ee9b5013cbec35ad96a6691cc97f7a0819eb67b746aba48f785d401300454"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_i_001_golden.json",
+      "source_sha256": "06090039e932acbfd4ac6f8439e890808d58476178a94a14c54b616d996e8407",
+      "source_git_blob": "0bb86cf68a5adbffd48ff7fcec49b90a230158a3",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_i_001_golden.json",
+      "pq_sha256": "47e45757144171e651bd1128928786457daac83bc7de5025fc3b5fcb5ef3f40e",
+      "test_id": "ENF-HC2-I-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "8967410765b72f9e7ca38ef36a7037a292deb7423c71e0a544f15d1574a170f8"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 455,
+          "signing_message_sha256": "d7d072f896bd2d79c84ef5d5e422e41cfe6f16a7294a253998bc8db000c8c6bf",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "5eeb430c19b1c591cc9dd7469da57f08b8f1e203cbcfcadc8d6548c19e0e08d2"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_i_002_negative.json",
+      "source_sha256": "fd8f90c0315ecef4a931653439105f3fb22014814a63d6be7a7f15be77081377",
+      "source_git_blob": "34b8fb5452473bc158cb170af10b167264fa75af",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_i_002_negative.json",
+      "pq_sha256": "c0d755faa89a8fd3e3152d1a9009ab696608bac41e5c39fc99aa6884023ccc0a",
+      "test_id": "ENF-HC2-I-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "a8b6950bd3d282dd6294c9c0a2cdaad340387f870701c8c351c8cb8e41df4452"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 455,
+          "signing_message_sha256": "27828adf11e21047d4d30f4fe50c879566fa26b2bbacc562708a38fb56df314c",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "c7f494838ef82b47b6384ba17e544163286a6ec61c6ccf741e755b243a04dd58"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_i_003_negative.json",
+      "source_sha256": "0857f1bcb5792ce53088e4d00e03a34b354fc4947bde3753386163d4b38ea4bf",
+      "source_git_blob": "8e122e0fddd22d60a80a2315d375705bcf96368d",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_i_003_negative.json",
+      "pq_sha256": "878d23d0d507ad1c3ed3741f8079ad007772c13623a05538fd2717579b67a8d7",
+      "test_id": "ENF-HC2-I-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "9e93f11c2aaf1d4a15f2a1f834cd4369cece47222793ce81b1da7b714301a19a"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "f450ad72e883261d1caef1e7d2d781610ec47d8fc5e266e33c7a3bdf3225934d",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "e13dcf88415304de302806f6978924705edcb9b4dae1e57aebd2d4f60ec46229"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_j_001_golden.json",
+      "source_sha256": "8815e4fc5970e6bf0feca0360810277089a13c3fb5c874c88aa174a52fc355b3",
+      "source_git_blob": "dfe6fef88f8f46c8e0df53a317eeb4af36d769f9",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_j_001_golden.json",
+      "pq_sha256": "9ff17feafce40533e94e0ba44d049d2bc975ffdbe145d8a6a53b15485f4adcff",
+      "test_id": "ENF-HC2-J-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "16d6fb5e5a93234767624367aae5560d8b3c7640f9d8388f4e9846fd00e7faf9"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "5e003a1105528be783bd5a2a361b3317ff8b5bc0864525ee0ee993c6f291ce9b",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "c3e11580bc3680fbf4c49355b89c647b14e211636e46744837f97dc69aae35a0"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_j_002_negative.json",
+      "source_sha256": "75308451fd11c8a80347f74d44aca95e354151fa10790caf4d05434f8c5a851c",
+      "source_git_blob": "a30e6e8d5ed9c2c3386a3f0360907f79bb483794",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_j_002_negative.json",
+      "pq_sha256": "669cbc0f9713ef010ee2d692bc767bd068a1a440da718800eb51661d499eb380",
+      "test_id": "ENF-HC2-J-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "b653084631ed9c70d2fa2ef9c6e1a0099609c06b4645d86273b87b5acc111a53"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 457,
+          "signing_message_sha256": "23fcf30eadcab3dc87589f2e5f8d613194135807a171d6c89d7a21b1d2184150",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "61763ccb829c0b1cb9fe5aec4197e9c6cbc7fd17917c004a544fc98dfc25f817"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_j_003_negative.json",
+      "source_sha256": "f231eccbf546a69e5daf8bb0a569e6207a8aeaa75fb0fc6c88fc95cef41c69cf",
+      "source_git_blob": "8962f11406182da0159d9fe375b135454b80f641",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_j_003_negative.json",
+      "pq_sha256": "84cab79015a86dda152bd2f0b6810983f30e626d47b98bde8ef21199d7d7be85",
+      "test_id": "ENF-HC2-J-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "0c9f0db82b417c93913b7b2eb3642bd8b2daa1400788ee618d9c103e14513940"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 456,
+          "signing_message_sha256": "c847b16b5ffbba2f0e2a31360d25fec223ff21abd03097a43f9e141ebc36c117",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "2eb37d2feca7a51ff7fdd77712512ffa15a156d3c9b0197ffc3ea4fdb8a36c94"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_k_001_golden.json",
+      "source_sha256": "726cbd66fd25a7cefbc454571160a758f17df9cb7effed6f74fefd52594fb715",
+      "source_git_blob": "f2e512591b73eff0c01305e62bf230a781f0c359",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_k_001_golden.json",
+      "pq_sha256": "6d1d3e3b5c790a3d365aea90e39729050ef287b2df3343e091c11f696c18cd2c",
+      "test_id": "ENF-HC2-K-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "6863febfcdc5cc9c76c30879386f5074ed399e8fa78c8ef48f5fa9563d20c94e"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 455,
+          "signing_message_sha256": "7cc1e5042be7ae399ea66dd75481b00fd1eb47eadddcbc75a7bdd1900e773b42",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "0f2672e7a2c96be0ce3a67f6584cfff28850fe1186aa4b8b1e95ae9a9b38ec9a"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_k_002_negative.json",
+      "source_sha256": "8e5f496ce5152dc57d05b31bbb9e942fdf4a65c8d3ee270e79fbb05ec8df9362",
+      "source_git_blob": "acb000cd368430f5af7b70cc2724a453f1afecff",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_k_002_negative.json",
+      "pq_sha256": "968599b89d272fc410f8f49fe2d07e7755b0119e4bcec7d10521c3f22419c9c2",
+      "test_id": "ENF-HC2-K-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "95fd7c8c4074b68721aac115a23a92c193300f31dc60098d868c8c1ff5b2d49a"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 455,
+          "signing_message_sha256": "2e12672901cceb218accc670326c8d7a855ff56fa1cad5ae6c8b02659156498b",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "93cfeaaa5dce6128a18bd85c6de09b3c59f8fc28e021958bdf406e01793148cb"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_k_003_negative.json",
+      "source_sha256": "cca03a9ee719883580a12dcdf4887969bed7b9537376eee5b339a00a3bce9dda",
+      "source_git_blob": "05577176f4a9e5b576a983950a63263255d6e46c",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_k_003_negative.json",
+      "pq_sha256": "9184282f6112c849adabe9402f3598973af515172b26fd14a2587af78576c75b",
+      "test_id": "ENF-HC2-K-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "5a235a26cab6602c99c05386c4398fceddca9daddcd1b0949da9c1586f6521ff"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 454,
+          "signing_message_sha256": "19bef3a1492c2c8836fec21d2b5d04b97c460e9dd5b2b5a23c7a71f3a6e1456e",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "a77ddbd0d1ab62c08d75564d1eec1f152cac7de2f563c4c4b90a67aff8c7eb54"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_l_001_golden.json",
+      "source_sha256": "49703ba1a20978b2406a574371d779a37b23ac87a283f39dd9e63682abae6c6a",
+      "source_git_blob": "121328453be77356eff78263fb7802228d0d0ec4",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_l_001_golden.json",
+      "pq_sha256": "cadce2be1f11c5f588326be1fb9f4116cab2f59c309518d99f587942ccd6eeb6",
+      "test_id": "ENF-HC2-L-001",
+      "expected": {
+        "outcome": "ALLOW",
+        "reason_codes": [],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "4567036ed8d7409196f3d257c4556b01bc1bc93a76041edce825d01d48fee5c3"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 454,
+          "signing_message_sha256": "f75d2df7fdf0cfc0cc1c37ecfa6aee35c46ad861d3d4b1c0a53f7ccf4553a45a",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "9a5474bd667f72f5843f72984c5d043e596dfec617c117a562b9e2c38980c5fe"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_l_002_negative.json",
+      "source_sha256": "cff3f6705ea6e6b2133a995aa25cc8dd1d7c9d755c3aa445b5cfee93d81f0ba9",
+      "source_git_blob": "7e695b2e2614a4d88b7092748d3ec3a24af6a5d0",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_l_002_negative.json",
+      "pq_sha256": "b5e9ec4a26f84e65ff5c0bcf6712ee0aef45d2e812c9d2d57fc2408688efe79e",
+      "test_id": "ENF-HC2-L-002",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "eaf3f0aae56546e284bb14fa2b11640d1a9065a74fdfb1a9da74e78a8673e5d7"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 454,
+          "signing_message_sha256": "46d1f67e55412dd0748bb467d1585665b29b423964a57ccb81cf1e2a0edce059",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "65c8ccb03c70859365fe9d9ed361365c403f7e8ec1b58e236f6ec49a277f09e8"
+        }
+      ]
+    },
+    {
+      "source_path": "vectors/enforcement-v2/hc2_l_003_negative.json",
+      "source_sha256": "297f9b4d901fd19448f61863cc7a38b13d8d6a3d68a5696d2e886a2329c0f905",
+      "source_git_blob": "7846820b6cc1142626b61d65d2abc427855606ed",
+      "pq_path": "vectors-pq/enforcement-v2/hc2_l_003_negative.json",
+      "pq_sha256": "08f5a2f1d541052926508d041af16b7d3ce96327087ee1078b79f4ca07fa85b9",
+      "test_id": "ENF-HC2-L-003",
+      "expected": {
+        "outcome": "DENY",
+        "reason_codes": [
+          "SCOPE_EXCEEDED"
+        ],
+        "action_hash": "04242787c01210e7ac914224772c16e45f947f7f9bea602164a21509816830ba"
+      },
+      "disposition": "PQ_CORPUS_MIGRATED",
+      "signatures": [
+        {
+          "path": "inputs.intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "6f69bfede914a7c87c0c71cd23c3b0a5227d75502fcbdae98e5af3c9f537a5c1"
+        },
+        {
+          "path": "inputs.decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 453,
+          "signing_message_sha256": "693d0c215998324d990c3797ddfea751c7bfcfb7615baab0ee4632f8feb77425",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "3454cbe1dfd9640289898bbc2d707607b352c83c327ddbad3da59daac10dd09f"
+        }
+      ]
+    }
+  ]
+}

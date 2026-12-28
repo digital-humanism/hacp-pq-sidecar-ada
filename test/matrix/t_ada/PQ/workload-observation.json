@@ -1,0 +1,44 @@
+{
+  "execution": "AGENT_EXECUTED",
+  "profile": "HACP-PQ-ADA-EX1",
+  "command": "pwsh -NoLogo -NoProfile -File ./test/matrix/t_ada/HTTP/run-http-reproduction.ps1 -IncludeWorkload",
+  "generator": {
+    "algorithm": "Pure ML-DSA-87",
+    "context": "empty",
+    "warmup_unique_token_ids": 100,
+    "measured_unique_token_ids": 5000,
+    "signature_self_check": "PASS",
+    "action_hash": "2643a4e7a42c4a0738864344d9a5eb2b092cf2a2d24dc7ac8b6f64a59c3a8c91"
+  },
+  "functional": {
+    "negative_403_deny": "PASS",
+    "single_200_allow": "PASS"
+  },
+  "observer_exit_code": 0,
+  "warmup": {
+    "requests": 100,
+    "success": 100,
+    "failed": 0,
+    "concurrency": 1,
+    "elapsed_ms": 1263.6958,
+    "mean_ms": 12.069745,
+    "p50_ms": 11.3326,
+    "p95_ms": 15.7259,
+    "p99_ms": 29.7374,
+    "max_ms": 60.7764
+  },
+  "measured": {
+    "requests": 5000,
+    "success": 5000,
+    "failed": 0,
+    "concurrency": 1,
+    "elapsed_ms": 63192.4756,
+    "mean_ms": 12.08729648,
+    "p50_ms": 11.428,
+    "p95_ms": 18.9748,
+    "p99_ms": 24.4931,
+    "max_ms": 158.6809
+  },
+  "private_key_cleanup": "REMOVED",
+  "result": "PASS"
+}

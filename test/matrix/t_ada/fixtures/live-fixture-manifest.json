@@ -1,0 +1,25 @@
+{
+  "profile": "HACP-PQ-ADA-EX1",
+  "fixtures": [
+    {
+      "path": "http-unauthorized-pq.json",
+      "sha256": "2a18b3b306bfe24bbedee8695952754e285db1415edb5a7723d70ad1a8398811",
+      "public_key_sha256": "0d97648cb1e359170437c354adc9f60414643b6f43c5102eaefbbaeefc6517e4"
+    },
+    {
+      "path": "http-oversize-pq.json",
+      "sha256": "62d70851e208a8595f321593ba605bdd0f80010413c8e3493340e7f9e8302d49",
+      "public_key_sha256": "0d97648cb1e359170437c354adc9f60414643b6f43c5102eaefbbaeefc6517e4"
+    },
+    {
+      "path": "mcp-unauthorized-pq.json",
+      "sha256": "441088f785209413031ab798a0da8800fb42f91379fa56b2dd744c629569d323",
+      "public_key_sha256": "0d97648cb1e359170437c354adc9f60414643b6f43c5102eaefbbaeefc6517e4"
+    },
+    {
+      "path": "mcp-oversize-pq.json",
+      "sha256": "a0f9fc6ded5fd1b1c3d2800164dd2de6bf74634a7aa567e9c9d881c8628dc7ed",
+      "public_key_sha256": "0d97648cb1e359170437c354adc9f60414643b6f43c5102eaefbbaeefc6517e4"
+    }
+  ]
+}

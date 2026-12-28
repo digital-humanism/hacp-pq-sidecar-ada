@@ -1,0 +1,20 @@
+name = "hacp_sidecar_ada"
+description = "Experimental Ada HACP sidecar with Pure ML-DSA-87 verification"
+version = "1.1.1"
+authors = ["Digital Humanism Collective"]
+maintainers = ["Digital Humanism Collective <digital.humanism.collective@protonmail.com>"]
+licenses = "AGPL-3.0-or-later"
+tags = ["hacp", "authorization", "ml-dsa-87", "ada", "spark"]
+project-files = ["hacp_ada.gpr"]
+
+executables = [
+    "hacp_ada_runner",
+    "hacp_ada_auth_v2_runner",
+    "hacp_ada_proxy",
+    "hacp_ada_mcp",
+    "hacp_ada_controlplane",
+    "hacp_ada_integrated"
+]
+
+[[depends-on]]
+aws = "=25.2.0"

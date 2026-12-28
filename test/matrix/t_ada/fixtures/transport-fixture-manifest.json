@@ -1,0 +1,57 @@
+{
+  "profile": "HACP-PQ-ADA-EX1",
+  "fixtures": [
+    {
+      "path": "http-allow-pq.json",
+      "sha256": "01d183228440df7c785859548ad58b21c94764e362bbe17280046b20bd2fe9b9",
+      "signatures": [
+        {
+          "path": "intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 447,
+          "signing_message_sha256": "e410d41ab7ceec3d00f529ac48bc78d1a93bd47ebc98d66786b95960173e26ab",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "a20a46ee0b09069a84a5523e890d4640dbf9c64c54ba99c1ae70ebaa2b7da92d"
+        },
+        {
+          "path": "decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 455,
+          "signing_message_sha256": "d28092b6aeb57a2935f2b05d1fbe8ed2bdd870a07007d107e8c87425eae84d03",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "0c7dd6c68e3eeaabcad1a5d7d0265c31eb122396ecb4b236aa32d5cbe4b1c541"
+        }
+      ]
+    },
+    {
+      "path": "mcp-allow-pq.json",
+      "sha256": "d5add67a90c4e66382f113036b49a288649d59284b101d3c8cf87909853b41ad",
+      "signatures": [
+        {
+          "path": "params.hacp_intent_envelope",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 437,
+          "signing_message_sha256": "2c852c009798f521679c30d0791d433f7d742ce1d7c213ca3f7ccb859d11f415",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "bfea68169cbfb7c440148004f66b4c439ab03c4bddaf876673dfa35d17ac66bb"
+        },
+        {
+          "path": "params.hacp_decision_token",
+          "original_signature_valid": true,
+          "disposition": "VALID_RESIGN",
+          "signing_message_bytes": 412,
+          "signing_message_sha256": "efb6f8537cd5b035e0cf67064ed63ddc851d9e618520d924d45320b7dbb6b901",
+          "pq_signature_bytes": 4627,
+          "pq_signature_base64url_chars": 6170,
+          "pq_signature_sha256": "b96b7b11a35bee725673de84ba0bbe9ecf4c3dd9f8b1d02f705e8146e38c6425"
+        }
+      ]
+    }
+  ]
+}

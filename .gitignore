@@ -1,0 +1,11 @@
+/bin/
+obj/
+.alire/
+__pycache__/
+*.pyc
+*.pyo
+*.jsonl
+*.log
+alire/
+
+/test/matrix/t_ada/PQ/bin/

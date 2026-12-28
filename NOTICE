@@ -1,0 +1,27 @@
+HUMANIST / HACP
+
+Component: hacp-pq-sidecar-ada
+
+Experiment: PQ-ADA-EX1
+
+Standalone experimental Ada/SPARK implementation of the HACP
+Enforcement Sidecar using Pure ML-DSA-87 / FIPS 204.
+
+Licensing:
+    LICENSE.md
+    COMMERCIAL.md
+
+Source provenance:
+    test/matrix/PROVENANCE.md
+
+Third-party dependencies and qualification materials:
+    THIRD_PARTY_NOTICES
+
+Canonical specification and conformance material retain their
+applicable source licensing and attribution.
+
+Commercial licensing contact:
+    digital.humanism.collective@protonmail.com
+
+Project:
+    https://human-authority.com/

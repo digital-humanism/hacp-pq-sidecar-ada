@@ -1,0 +1,80 @@
+# Third-Party Notices
+
+## OpenSSL
+
+Observed version: 3.6.5.
+License: Apache License 2.0.
+Copyright: The OpenSSL Project Authors.
+
+Used through the external libcrypto backend for Pure ML-DSA-87
+signature verification.
+
+Upstream:
+https://openssl-library.org/source/license/
+
+## libsodium
+
+License: ISC.
+
+Used by the Ada SHA-256 binding.
+
+Upstream:
+https://github.com/jedisct1/libsodium
+
+## Ada Web Server (AWS)
+
+Version: 25.2.0.
+Author: AdaCore.
+License: GPL-3.0-only WITH GCC-exception-3.1.
+
+Upstream:
+https://github.com/AdaCore/aws
+https://alire.ada.dev/crates/aws
+
+## Python cryptography
+
+Observed version: 50.0.0.
+License: Apache-2.0 OR BSD-3-Clause.
+
+Used for test tooling and independent cryptographic cross-checks.
+
+Upstream:
+https://github.com/pyca/cryptography
+
+## NIST ACVP qualification material
+
+Source:
+https://github.com/usnistgov/ACVP-Server
+
+Source commit:
+c719d09ba78c58c8a2083f0967c23fafb2e088bc
+
+Dataset: ML-DSA-sigVer-FIPS204.
+
+Original dataset attribution and evidence identities are preserved
+in test/matrix/PROVENANCE.md and the applicable PQ evidence records.
+
+## HACP specification and conformance material
+
+Source:
+https://github.com/digital-humanism/hacp-spec
+
+Canonical specification, schemas, vectors and derived experimental
+fixtures retain their applicable source licensing and provenance.
+
+See test/matrix/PROVENANCE.md.
+
+## Licensing boundary
+
+External software and third-party material remain subject to their
+respective upstream licenses and attribution requirements.
+
+This notice identifies principal dependencies and qualification
+materials. It does not replace the applicable upstream license
+texts or notices, including those of transitive dependencies.
+
+No upstream cryptographic implementation is relicensed by
+the HUMANIST / HACP Commercial Dual Licensing model.
+
+The use of NIST ACVP datasets does not imply official NIST
+validation or certification of this implementation.
