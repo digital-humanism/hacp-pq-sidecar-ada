@@ -1,5 +1,25 @@
 # hacp-pq-sidecar-ada
 
+![Release](https://img.shields.io/badge/HACP-1.1.1-334155?style=flat-square)
+![Ada](https://img.shields.io/badge/Ada%20%2F%20SPARK-implementation-334155?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Experimental-b7791f?style=flat-square)
+
+![Core](https://img.shields.io/badge/HACP--Core-38%2F38%20PASS-16784a?style=flat-square)
+![HC2](https://img.shields.io/badge/HC2--55-55%2F55%20PASS-16784a?style=flat-square)
+![Authorization](https://img.shields.io/badge/Authorization--v2-3%2F3%20PASS-16784a?style=flat-square)
+
+![Signature](https://img.shields.io/badge/Signature-ML--DSA--87-334155?style=flat-square)
+![Standard](https://img.shields.io/badge/Standard-NIST%20FIPS%20204-334155?style=flat-square)
+![Security](https://img.shields.io/badge/Security-Category%205-334155?style=flat-square)
+
+![ACVP](https://img.shields.io/badge/NIST%20ACVP-15%2F15%20PASS-16784a?style=flat-square)
+![Runtime](https://img.shields.io/badge/Runtime-5%2F5%20PASS-16784a?style=flat-square)
+![HTTP workload](https://img.shields.io/badge/HTTP%20workload-5000%2F5000%20PASS-16784a?style=flat-square)
+
+[![License](https://img.shields.io/badge/License-AGPLv3%2B%20%2B%20Commercial-334155?style=flat-square)](LICENSE.md)
+[![Experimental reproduction](https://img.shields.io/badge/Experimental%20reproduction-verified-16784a?style=flat-square)](#verified-evidence)
+
+
 **HUMANS ARE THE SOURCE OF AUTHORITY.**
 
 **A CRYPTOGRAPHIC SIGNATURE AUTHENTICATES THE SIGNED DATA UNDER A PROVIDED TRUSTED KEY; IT DOES NOT CONFER AUTHORITY.**
