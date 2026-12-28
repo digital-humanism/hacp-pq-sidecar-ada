@@ -1,4 +1,4 @@
-name: Ada Fast CI
+name: PQ Ada Fast CI
 
 on:
   push:
@@ -47,6 +47,7 @@ jobs:
           update: true
           install: >-
             mingw-w64-x86_64-libsodium
+            mingw-w64-x86_64-openssl
 
       - name: Select exact Ada toolchain
         shell: pwsh
@@ -78,7 +79,7 @@ jobs:
             throw "Unexpected Alire version: $Alire"
           }
 
-      - name: Run Ada fast CI
+      - name: Run PQ Ada fast CI
         shell: pwsh
         env:
           HACP_MSYS2_ROOT: ${{ steps.msys2.outputs.msys2-location }}

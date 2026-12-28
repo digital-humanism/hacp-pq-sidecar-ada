@@ -28,7 +28,7 @@ $RepoRoot =
     Split-Path -Parent $TestRoot
 
 Write-Host '============================================================'
-Write-Host 'HACP SIDECAR ADA — FAST CI'
+Write-Host 'HACP PQ SIDECAR ADA — FAST CI'
 Write-Host '============================================================'
 
 if ($PSVersionTable.PSEdition -ne 'Core') {
@@ -199,6 +199,74 @@ if (
     throw "libsodium link library missing under: $MingwLib"
 }
 
+$CryptoDll =
+    Join-Path $MingwBin 'libcrypto-3-x64.dll'
+
+if (-not (Test-Path -LiteralPath $CryptoDll -PathType Leaf)) {
+    throw "OpenSSL runtime missing: $CryptoDll"
+}
+
+$CryptoImportLibrary =
+    Join-Path $MingwLib 'libcrypto.dll.a'
+
+$CryptoStaticLibrary =
+    Join-Path $MingwLib 'libcrypto.a'
+
+if (
+    -not (
+        (Test-Path -LiteralPath $CryptoImportLibrary -PathType Leaf) -or
+        (Test-Path -LiteralPath $CryptoStaticLibrary -PathType Leaf)
+    )
+) {
+    throw "OpenSSL link library missing under: $MingwLib"
+}
+
+$OpenSSLExe =
+    Join-Path $MingwBin 'openssl.exe'
+
+if (-not (Test-Path -LiteralPath $OpenSSLExe -PathType Leaf)) {
+    throw "OpenSSL executable missing: $OpenSSLExe"
+}
+
+$OpenSSLVersion =
+    @(& $OpenSSLExe version)
+
+if ($LASTEXITCODE -ne 0) {
+    throw 'OpenSSL version query failed.'
+}
+
+$OpenSSLVersion | ForEach-Object {
+    Write-Host "OPENSSL_VERSION=$_"
+}
+
+$OpenSSLAlgorithms =
+    @(
+        & $OpenSSLExe list `
+            -signature-algorithms `
+            -provider default `
+            -propquery 'provider=default'
+    )
+
+if ($LASTEXITCODE -ne 0) {
+    throw 'OpenSSL default provider query failed.'
+}
+
+$MLDSA87 =
+    @(
+        $OpenSSLAlgorithms |
+        Where-Object {
+            $_ -match '(?i)(?<![A-Z0-9-])ML-DSA-87(?![A-Z0-9-])'
+        }
+    )
+
+if ($MLDSA87.Count -eq 0) {
+    throw 'ML-DSA-87 unavailable from OpenSSL default provider.'
+}
+
+Write-Host 'OPENSSL_RUNTIME=PASS'
+Write-Host 'OPENSSL_LINK_MATERIAL=PASS'
+Write-Host 'OPENSSL_DEFAULT_PROVIDER_ML_DSA_87=PASS'
+
 Write-Host "MINGW_LIB=$MingwLib"
 Write-Host 'LIBSODIUM_LINK_MATERIAL=PASS'
 Write-Host 'TOOLCHAIN_RESOLUTION=PASS'
@@ -336,7 +404,7 @@ finally {
 
 Write-Host
 Write-Host '============================================================'
-Write-Host 'FAST CI FINAL'
+Write-Host 'PQ FAST CI FINAL'
 Write-Host '============================================================'
 Write-Host 'ADA_BUILD=PASS'
 Write-Host 'CORE_FAMILY=PASS'
@@ -347,4 +415,4 @@ Write-Host 'PARITY_RUN=NO'
 Write-Host 'RUNTIME_RUN=NO'
 Write-Host 'HTTP_RUN=NO'
 Write-Host 'SYNTHETIC_TOTAL=NOT_USED'
-Write-Host 'ADA_FAST_CI=PASS'
+Write-Host 'PQ_ADA_FAST_CI=PASS'
