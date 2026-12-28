@@ -45,9 +45,55 @@ jobs:
           msystem: MINGW64
           suppress-deprecation-warnings: msystem-mingw64
           update: true
-          install: >-
-            mingw-w64-x86_64-libsodium
+          install: curl
+
+      - name: Install pinned MINGW64 cryptographic dependencies
+        shell: msys2 {0}
+        run: |
+          set -euo pipefail
+
+          archive='https://repo.msys2.org/mingw/mingw64'
+          work="$(mktemp -d)"
+          trap 'rm -rf -- "$work"' EXIT
+
+          sodium='mingw-w64-x86_64-libsodium-1.0.22-3-any.pkg.tar.zst'
+          crypto='mingw-w64-x86_64-openssl-3.6.5-1-any.pkg.tar.zst'
+
+          for package in "$sodium" "$crypto"; do
+            curl --fail --silent --show-error --location \
+              --proto '=https' --proto-redir '=https' \
+              --output "$work/$package" "$archive/$package"
+
+            curl --fail --silent --show-error --location \
+              --proto '=https' --proto-redir '=https' \
+              --output "$work/$package.sig" "$archive/$package.sig"
+          done
+
+          awk '
+            /^[[:space:]]*LocalFileSigLevel[[:space:]]*=/ { next }
+            { print }
+            /^\[options\][[:space:]]*$/ {
+              print "LocalFileSigLevel = Required TrustedOnly"
+            }
+          ' /etc/pacman.conf > "$work/pacman.conf"
+
+          grep -Fxq 'LocalFileSigLevel = Required TrustedOnly' \
+            "$work/pacman.conf"
+
+          pacman --config "$work/pacman.conf" \
+            --noconfirm -U \
+            "$work/$sodium" "$work/$crypto"
+
+          test "$(pacman -Q mingw-w64-x86_64-libsodium)" = \
+            'mingw-w64-x86_64-libsodium 1.0.22-3'
+
+          test "$(pacman -Q mingw-w64-x86_64-openssl)" = \
+            'mingw-w64-x86_64-openssl 3.6.5-1'
+
+          pacman -Q mingw-w64-x86_64-libsodium \
             mingw-w64-x86_64-openssl
+
+          echo 'PINNED_MINGW64_DEPENDENCIES=PASS'
 
       - name: Select exact Ada toolchain
         shell: pwsh
