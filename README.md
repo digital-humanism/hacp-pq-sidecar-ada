@@ -19,6 +19,8 @@
 [![License](https://img.shields.io/badge/License-AGPLv3%2B%20%2B%20Commercial-334155?style=flat-square)](LICENSE.md)
 [![Experimental reproduction](https://img.shields.io/badge/Experimental%20reproduction-verified-16784a?style=flat-square)](#verified-evidence)
 
+[![PQ Ada Fast CI](https://github.com/digital-humanism/hacp-pq-sidecar-ada/actions/workflows/ci.yml/badge.svg?branch=RELEASE%2F1.1.1)](https://github.com/digital-humanism/hacp-pq-sidecar-ada/actions/workflows/ci.yml?query=branch%3ARELEASE%2F1.1.1)
+
 
 **HUMANS ARE THE SOURCE OF AUTHORITY.**
 
